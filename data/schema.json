@@ -1,0 +1,222 @@
+{
+  "repo": "taobao-jd-product-specs-qa-sample-2026",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "taobao_products_2026.parquet",
+      "rows": 158,
+      "bytes": 30075,
+      "columns": [
+        {
+          "column": "id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "price",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "currency",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "price_basis",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "location",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "shop_name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "image_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "original_price",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "is_tmall",
+          "type": "BOOLEAN"
+        },
+        {
+          "column": "search_rank",
+          "type": "BIGINT"
+        },
+        {
+          "column": "free_shipping",
+          "type": "BOOLEAN"
+        },
+        {
+          "column": "images",
+          "type": "VARCHAR[]"
+        },
+        {
+          "column": "platform",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "query_keyword",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "captured_at_utc",
+          "type": "TIMESTAMP WITH TIME ZONE"
+        }
+      ],
+      "sample_rows": 158
+    },
+    {
+      "file": "jd_products_2026.parquet",
+      "rows": 5,
+      "bytes": 5430,
+      "columns": [
+        {
+          "column": "item_id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "price",
+          "type": "BIGINT"
+        },
+        {
+          "column": "currency",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "review_count",
+          "type": "BIGINT"
+        },
+        {
+          "column": "review_count_display",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "good_rate",
+          "type": "BIGINT"
+        },
+        {
+          "column": "shop_id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "shop_name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "shop_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "is_jd_self",
+          "type": "BOOLEAN"
+        },
+        {
+          "column": "category_ids",
+          "type": "VARCHAR[]"
+        },
+        {
+          "column": "image_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "platform",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "query_keyword",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "captured_at_utc",
+          "type": "TIMESTAMP WITH TIME ZONE"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "jd_buyer_qa_2026.parquet",
+      "rows": 4,
+      "bytes": 4081,
+      "columns": [
+        {
+          "column": "id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "item_id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "text",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "posted_date",
+          "type": "DATE"
+        },
+        {
+          "column": "author_name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ip_location",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "answer_count",
+          "type": "BIGINT"
+        },
+        {
+          "column": "seller_answer_count",
+          "type": "BIGINT"
+        },
+        {
+          "column": "answers",
+          "type": "STRUCT(id VARCHAR, \"text\" VARCHAR, posted_date DATE, author_name VARCHAR, ip_location VARCHAR, like_count BIGINT)[]"
+        },
+        {
+          "column": "has_more_answers",
+          "type": "BOOLEAN"
+        },
+        {
+          "column": "position",
+          "type": "BIGINT"
+        },
+        {
+          "column": "question_count",
+          "type": "BIGINT"
+        },
+        {
+          "column": "platform",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "captured_at_utc",
+          "type": "TIMESTAMP WITH TIME ZONE"
+        }
+      ],
+      "sample_rows": 0
+    }
+  ]
+}
